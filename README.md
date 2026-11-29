@@ -7,7 +7,7 @@ dedicated / shared / virtual devices.
 **Team**
 | Name | Roll No. | Role |
 |---|---|---|
-| Keshav Kumar | 2401010185 | OS / Core Implementation |
+| Keshav Kumar(Leader) | 2401010185 | OS / Core Implementation |
 | Anubhav Rodhiya | 2401010164 | Interface & Visualization |
 | Vishal Takkar | 2401010200 | Testing & Performance |
 
